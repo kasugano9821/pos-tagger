@@ -5,11 +5,13 @@
 
 CodePenのページ開いたときに最初に入力されているやつを参考に作りました。
 
+---
+
 以下AIに書かせた説明書き
 
 ### 使い方
 
-1. `https://kasugano9821.github.io/pos-tagger/`にアクセスする
+1. [https://kasugano9821.github.io/pos-tagger/](https://kasugano9821.github.io/pos-tagger/)にアクセスする
 2. 入力欄に英文を入力する(入力するたびに自動で解析されます)
 3. 単語をクリックすると、品詞・日本語の意味・タグが下に表示される
 
